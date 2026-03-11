@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Black background -->
+  <rect width="32" height="32" fill="#080808"/>
+  
+  <!-- Crosshair arms -->
+  <!-- Top arm -->
+  <rect x="15" y="2" width="2" height="8" fill="#FFE135"/>
+  <!-- Bottom arm -->
+  <rect x="15" y="22" width="2" height="8" fill="#FFE135"/>
+  <!-- Left arm -->
+  <rect x="2" y="15" width="8" height="2" fill="#FFE135"/>
+  <!-- Right arm -->
+  <rect x="22" y="15" width="8" height="2" fill="#FFE135"/>
+
+  <!-- Centre dot -->
+  <rect x="14" y="14" width="4" height="4" fill="#FFE135"/>
+</svg>
