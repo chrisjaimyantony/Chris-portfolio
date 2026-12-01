@@ -53,6 +53,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(10,10,15,0.95);border-bott
 .hero-sub{font-family:'Comic Neue',cursive;font-style:italic;font-size:0.92rem;color:var(--muted);margin-top:12px;max-width:400px;line-height:1.7;}
 .hero-nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px;}
 .hero-nav a{font-family:'Comic Neue',cursive;font-weight:700;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.5px;color:var(--bg);background:var(--yellow);padding:5px 12px;border:2px solid var(--text);transition:all 0.15s;}
+.hero-nav .cv-download{background:var(--green);}
 .hero-nav a:hover{background:var(--pink);color:var(--text);transform:translate(-2px,-2px);box-shadow:2px 2px 0 var(--text);}
 .hero-stat{text-align:center;border:2px solid var(--rule);padding:14px 8px;}
 .hero-stat-num{font-family:'Bangers',cursive;font-size:2rem;color:var(--pink);line-height:1;}
