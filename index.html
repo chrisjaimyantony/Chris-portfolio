@@ -1,364 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chris Jaimy Antony — AI Researcher</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,400&family=Caveat:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Academic portfolio of Chris Jaimy Antony, studying language model alignment, counterfactual fairness and human-centred AI." name="description"/><meta content="#f7f5ee" name="theme-color"/><title>Chris Jaimy Antony — Research &amp; selected work</title><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%232438a4'/%3E%3Ctext x='24' y='33' text-anchor='middle' font-family='Georgia' font-size='26' fill='white'%3EC%3C/text%3E%3C/svg%3E" rel="icon"/>
 <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-<nav>
-  <span class="nav-name">CJA</span>
-  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#about">about</a></li>
-    <li><a href="#research">research</a></li>
-    <li><a href="#projects">projects</a></li>
-    <li><a href="#experience">experience</a></li>
-    <li><a href="#writing">writing</a></li>
-    <li><a href="#skills">skills</a></li>
-    <li><a href="#contact">contact</a></li>
-  </ul>
-  <span class="nav-status">● currently: caffeinated</span>
-</nav>
-
-<!-- ═══ HERO ═══ -->
-<div class="hero" id="top">
-  <div class="hero-left">
-    <h1>Chris Jaimy<br><span class="accent">Antony</span></h1>
-    <div class="hero-tag">I study why AI is biased. I also accidentally electrocute myself with microcontrollers. There might be a connection.</div>
-    <p class="hero-sub">Third-year B.Sc. in AI &amp; Data Science at Christ University, New Delhi. Research intern at the University of Seville. Building systems that are honest about how they reason.</p>
-    <div class="hero-nav">
-      <a href="#about">about</a>
-      <a href="#research">research</a>
-      <a href="#projects">projects</a>
-      <a href="#experience">experience</a>
-      <a href="#writing">writing</a>
-      <a href="#contact">contact</a>
-      <a href="Chris_Jaimy_Antony_CV.pdf" class="cv-download" download>Download CV</a>
-    </div>
-  </div>
-  <div class="hero-right">
-    <div class="hero-stat"><div class="hero-stat-num">3</div><div class="hero-stat-label">Research<br>Projects</div></div>
-    <div class="hero-stat"><div class="hero-stat-num">11</div><div class="hero-stat-label">LinkedIn<br>Articles</div></div>
-    <div class="hero-stat"><div class="hero-stat-num">2</div><div class="hero-stat-label">Sensors<br>Fried</div></div>
-  </div>
-</div>
-
-<!-- ═══ ABOUT ═══ -->
-<div class="about-section" id="about">
-  <div class="about-left">
-    <div class="label">01 — About</div>
-    <p>Most of my work revolves around one question: <span class="hl">can AI systems be held accountable for the biases they carry?</span> Every dataset encodes someone's worldview. Every label reflects a judgment. Models learn to present these interpretations as objective truth. I'm interested in what happens when those interpretations cause harm.</p>
-    <p>I developed a framework called <strong>CLIFF</strong> for evaluating fairness in LLMs through causal analysis. Won first prize at a research colloquium in 2026. Had to defend it in front of a faculty panel. They asked hard questions. I did not cry. <span class="hand" style="font-size:0.9rem;margin-left:4px;">almost</span></p>
-    <p>Beyond fairness research, I build things. <strong>S.E.N.T.R.Y.</strong> is a respiratory screening device on an ESP32 — five sensor modules, offline, designed for settings where equipment doesn't exist. I fried two sensors building it and got mildly electrocuted twice. It now works, which feels like a miracle. <span class="hand" style="font-size:0.85rem;margin-left:4px;">patent pending</span></p>
-    <p><a href="https://aeris-eight-orpin.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>AERIS</strong></a> reasons about engine failures transparently using NASA data. <strong>E.A.R.T.H.</strong> forecasts India's renewable energy future. I lead the <strong>Centre for Artificial Intelligence</strong> at Christ University — three roles in two years. I write about fairness and LLM reasoning. Eleven LinkedIn articles.</p>
-    <span class="hand-note">Nietzsche and Dostoevsky probably influenced all of this more than I realize</span>
-  </div>
-  <div class="about-right">
-    <div class="mi"><div class="mi-k">University</div><div class="mi-v">Christ University, Delhi NCR<span class="sub">B.Sc. AI &amp; Data Science · 3rd Year</span></div></div>
-    <div class="mi"><div class="mi-k">Internship</div><div class="mi-v">Universidad de Sevilla<span class="sub">Research Intern · May 2026 – Present</span></div></div>
-    <div class="mi"><div class="mi-k">Leadership</div><div class="mi-v">Overall Leader<span class="sub">Centre for Artificial Intelligence</span></div></div>
-    <div class="mi"><div class="mi-k">Focus</div><div class="mi-v">Ethical AI · Causal Fairness · AI Safety</div></div>
-    <div class="mi"><div class="mi-k">Reading</div><div class="mi-v">Nietzsche · Dostoevsky · Papers that look like hieroglyphics</div></div>
-    <div class="mi"><div class="mi-k">Languages</div><div class="mi-v">English · Hindi</div></div>
-  </div>
-</div>
-
-<!-- ═══ QUOTE ═══ -->
-<div class="speech">
-  <p>THE QUESTION ISN'T WHICH AI IS BEST, BECAUSE HUME WOULD ASK WHAT DEFINES 'BEST.' THE QUESTION IS: WHICH UNRESOLVED PHILOSOPHICAL DEBATE DO YOU WANT RUNNING IN THE BACKGROUND OF YOUR LIFE?</p>
-  <cite>— me, having a normal one at 2am about AI philosophies</cite>
-</div>
-<div class="divider-pink"></div>
-
-<!-- ═══ RESEARCH ═══ -->
-<div id="research">
-  <div style="padding:40px 40px 0;"><div class="label">02</div><div class="sec-title"><span class="num">02</span> Research</div></div>
-  <div class="res-grid">
-
-    <div class="res-entry res-full">
-      <div class="res-idx">01</div>
-      <div class="res-title-2">CLIFF — Causal Framework for Evaluating LLM Fairness</div>
-      <div class="res-badge">In Progress</div>
-      <div class="res-meta">Personal research · Extended at University of Seville</div>
-      <p class="res-text">CLIFF started with a simple question: is this language model <strong>actually fair</strong>, or does it just look fair because you measured the wrong thing? Most fairness checks ask "do outcomes look roughly equal?" CLIFF asks "but are they <em>actually</em> equal, or are you just not looking carefully enough?"</p>
-      <p class="res-text">It uses <strong>causal analysis</strong> to test whether protected attributes like race, gender, or socioeconomic status are influencing outputs through pathways they shouldn't be. A model can appear fair on aggregate while systematically discriminating in specific contexts. CLIFF catches that.</p>
-      <p class="res-text">The paper — <em>"From Statistical Patterns to Causal Guarantees: Evaluating LLM Fairness with CLIFF"</em> — won first prize at the CAPS Research Colloquium 2026. Defended it under faculty questioning. Now being extended at the University of Seville, focusing on fairness, safety, and human preference alignment in LLMs.</p>
-      <div class="res-tags"><span class="res-tag hot">LLMs</span><span class="res-tag">Causal Inference</span><span class="res-tag hot">Counterfactual Fairness</span><span class="res-tag">Ethical AI</span></div>
-    </div>
-
-    <div class="res-entry">
-      <div class="res-idx">02</div>
-      <div class="res-title-2">S.E.N.T.R.Y. — v1.6</div>
-      <div class="res-badge yellow">Ongoing</div>
-      <div class="res-meta">Respiratory Screening · ESP32 · Edge AI · No Internet</div>
-      <p class="res-text">The pitch: respiratory screening for places that can't afford it. The reality: two fried sensors, one mild electrocution, two full days debugging I2C bus lockups at 2am, and a professor who very graciously lent me replacement parts because I was too stubborn to buy new ones.</p>
-      <p class="res-text">Five sensor modules, completely offline. <strong>MQ-135</strong>, <strong>HX710B</strong>, <strong>INMP441</strong>, <strong>MAX30102</strong>, <strong>MLX90614</strong>. All algorithms backed by 6 peer-reviewed papers. Risk scorer maps multi-sensor patterns to suggested conditions.</p>
-      <span class="hand-block">electrocution count: 2 · sensor deaths: 2 · worth it: yes</span>
-      <div class="res-tags"><span class="res-tag">ESP32</span><span class="res-tag">MicroPython</span><span class="res-tag">IoT</span><span class="res-tag">Edge AI</span><span class="res-tag hot">Healthcare</span></div>
-      <div class="res-patent">Patent Pending</div>
-    </div>
-
-    <div class="res-entry">
-      <div class="res-idx">03</div>
-      <div class="res-title-2">AERIS — Engine Reasoning &amp; Intervention System</div>
-      <div class="res-badge blue">In Progress</div>
-      <div class="res-meta">Explainable AI · NASA C-MAPSS</div>
-      <p class="res-text">I stared at an HDF5 file for a month. NASA's file format is not designed for human comprehension. Eventually figured it out and built a system that reasons about engine failures with human-readable explanations — not just numbers, but "here's what broke, here's why, here's what to do about it."</p>
-      <span class="hand-note">the month of staring was the most valuable part, honestly</span>
-      <div class="res-tags" style="margin-top:12px;"><span class="res-tag">Explainable AI</span><span class="res-tag">Predictive Maintenance</span><span class="res-tag hot">Reasoning Systems</span></div>
-      <a href="https://aeris-eight-orpin.vercel.app/" target="_blank" rel="noopener noreferrer" class="res-link">Live Demo →</a>
-    </div>
-
-  </div>
-</div>
-
-<div class="divider-blue"></div>
-
-<!-- ═══ PROJECTS ═══ -->
-<div id="projects">
-  <div style="padding:40px 40px 0;"><div class="label">03</div><div class="sec-title"><span class="num">03</span> Shipped <span class="pop">Projects</span></div></div>
-  <div class="proj-grid">
-
-    <div class="proj-card">
-      <div class="proj-card-title">E.A.R.T.H.</div>
-      <div class="proj-card-badge shipped">★ SHIPPED · APR–JUL 2025</div>
-      <p class="proj-card-text">Forecasting dashboard for renewable energy across Indian states. Five energy sources, real public datasets, 21 data iterations. The "21 iterations" is not a flex — it's a cry for help.</p>
-      <div class="res-tags" style="margin-top:8px;"><span class="res-tag">Streamlit</span><span class="res-tag">Scikit-learn</span><span class="res-tag">Plotly</span></div>
-      <a href="https://github.com/chrisjaimyantony/renewable-india-dataset" target="_blank" rel="noopener noreferrer" class="proj-card-link">GitHub →</a>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-card-title">HyperMac</div>
-      <div class="proj-card-badge starred">★ SHIPPED · ALPHA · STARRED</div>
-      <p class="proj-card-text">macOS window tiling. Built because I kept hitting screen edges and getting angry. In alpha, growing stars. Sometimes the best product research is personal frustration.</p>
-      <a href="https://github.com/chrisjaimyantony/HyperMac" target="_blank" rel="noopener noreferrer" class="proj-card-link">GitHub →</a>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-card-title">ComicCrafter</div>
-      <div class="proj-card-badge shipped">★ SHIPPED</div>
-      <p class="proj-card-text">LLM scene descriptions → comic panels via locally hosted Diffusion model. The comics are... actually decent. Which surprised everyone, including me.</p>
-      <a href="https://github.com/Delirious-code/ComicCrafter" target="_blank" rel="noopener noreferrer" class="proj-card-link">GitHub →</a>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-card-title">AI Task Scheduler</div>
-      <div class="proj-card-badge shipped">★ SHIPPED</div>
-      <p class="proj-card-text">Talk to your computer. It makes a to-do list. The future is here and it's slightly inconvenient.</p>
-      <a href="https://github.com/Delirious-code/AI-Task-Scheduler" target="_blank" rel="noopener noreferrer" class="proj-card-link">GitHub →</a>
-    </div>
-
-  </div>
-</div>
-
-<div class="divider-pink"></div>
-
-<!-- ═══ EXPERIENCE ═══ -->
-<div id="experience">
-  <div style="padding:40px 40px 0;"><div class="label">04</div><div class="sec-title"><span class="num">04</span> Experience</div></div>
-  <div class="exp-section">
-
-    <div class="exp-card">
-      <div class="exp-card-inner">
-        <div class="exp-card-left">
-          <div class="exp-org">Universidad de Sevilla</div>
-          <div class="exp-date">May 2026 – Present</div>
-          <div class="exp-badge research">Research</div>
-        </div>
-        <div class="exp-card-right">
-          <div class="exp-role">AI Safety &amp; LLM Alignment</div>
-          <div class="exp-desc"><ul>
-            <li>Fairness, safety, and human preference alignment in LLMs.</li>
-            <li>International collaboration between Seville and Christ University.</li>
-            <li>Extending CLIFF framework into broader responsible deployment questions.</li>
-          </ul></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-card-inner">
-        <div class="exp-card-left">
-          <div class="exp-org">Centre for AI, Christ Univ.</div>
-          <div class="exp-date">Sep 2024 – Present</div>
-          <div class="exp-badge leadership">Leadership</div>
-        </div>
-        <div class="exp-card-right">
-          <div class="exp-role">Overall Leader · Jul 2026 – Present</div>
-          <div class="exp-desc"><ul>
-            <li>Lead a multidisciplinary student org focused on AI initiatives.</li>
-            <li>Workshops, competitions, seminars, and technical events.</li>
-            <li>Research, content, PR, logistics, and technical teams.</li>
-          </ul></div>
-          <div class="exp-sub">Previously: Research &amp; Content Head (2025–26) · Interim Leader (2024–25)</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-card-inner">
-        <div class="exp-card-left">
-          <div class="exp-org">Intel Corporation</div>
-          <div class="exp-date">Sep 2024 – Apr 2025</div>
-          <div class="exp-badge trainer">Trainer</div>
-        </div>
-        <div class="exp-card-right">
-          <div class="exp-role">Unnati AI &amp; ML Trainer</div>
-          <div class="exp-desc"><ul>
-            <li>Campus trainer for ML fundamentals and Python.</li>
-            <li>Sessions across 4 classes. Students survived.</li>
-          </ul></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-card-inner">
-        <div class="exp-card-left">
-          <div class="exp-org">Avishkaar</div>
-          <div class="exp-date">May 2025 – Jun 2025</div>
-          <div class="exp-badge internship">Internship</div>
-        </div>
-        <div class="exp-card-right">
-          <div class="exp-role">Technical Writing Intern</div>
-          <div class="exp-desc"><ul>
-            <li>Designed decks, tested conversational bots, documented APIs.</li>
-          </ul></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-card-inner">
-        <div class="exp-card-left">
-          <div class="exp-org">Christ University</div>
-          <div class="exp-date">Aug 2024 – Present</div>
-          <div class="exp-badge campus">Campus</div>
-        </div>
-        <div class="exp-card-right">
-          <div class="exp-desc"><ul>
-            <li><strong>Co-Technical &amp; Media Head</strong> — Corporate Club (Oct 2025 – May 2026)</li>
-            <li><strong>Dept. Social Action</strong> — Gmail literacy workshops, digital outreach</li>
-            <li><strong>Eulim Science Club</strong> — Technical Team (2024–2026)</li>
-            <li><strong>SWO Technical Team</strong> — Member (2024–2026)</li>
-            <li><strong>TechGenX</strong> — Technical Team (Aug–Oct 2024)</li>
-          </ul></div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ═══ WRITING ═══ -->
-<div id="writing">
-  <div style="padding:40px 40px 0;"><div class="label">05</div><div class="sec-title"><span class="num">05</span> Writing</div>
-    <p style="font-family:'Comic Neue',cursive;font-style:italic;font-size:0.88rem;color:var(--muted);margin-bottom:20px;">Fairness, LLM reasoning, and where AI meets science. All on LinkedIn.</p>
-  </div>
-  <div style="padding:0 40px 40px;">
-    <ul class="writing-list">
-      <li class="writing-item"><span class="writing-num">01</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/why-your-llm-biased-its-because-trained-reddit-chris-jaimy-antony-ez4le/" target="_blank" rel="noopener noreferrer">Why is Your LLM Biased? No, it's Not Because it was Trained on Reddit</a></div><div class="writing-meta fairness">Fairness &amp; Bias</div><div class="writing-note">Reposted by Philip Resnik</div><p class="writing-excerpt">The real roots go far deeper than training data.</p></div></li>
-      <li class="writing-item"><span class="writing-num">02</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/your-model-might-racist-even-though-you-tried-chris-jaimy-antony-ap8he/" target="_blank" rel="noopener noreferrer">Your Model Might be Racist (Even Though You Tried)</a></div><div class="writing-meta fairness">Fairness &amp; Bias</div><p class="writing-excerpt">Good intentions aren't enough.</p></div></li>
-      <li class="writing-item"><span class="writing-num">03</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/just-react-said-itll-fine-lied-chris-jaimy-antony-exnre/" target="_blank" rel="noopener noreferrer">"Just ReAct." They Said. (They Lied)</a></div><div class="writing-meta reasoning">LLM Reasoning</div></div></li>
-      <li class="writing-item"><span class="writing-num">04</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/llms-cant-think-unless-can-comedy-two-conclusions-chris-jaimy-antony-lgn0f/" target="_blank" rel="noopener noreferrer">LLMs Can't Think, Unless They Can. The Comedy of Two Conclusions</a></div><div class="writing-meta reasoning">LLM Reasoning</div></div></li>
-      <li class="writing-item"><span class="writing-num">05</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/ai-steps-labs-spatial-agent-future-biology-chris-jaimy-antony-fdfhe/" target="_blank" rel="noopener noreferrer">AI Steps Into Labs: Spatial Agent and the Future of Biology</a></div><div class="writing-meta science">AI in Science</div></div></li>
-      <li class="writing-item"><span class="writing-num">06</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/ai-grows-helps-creation-new-compounds-chris-jaimy-antony-f86be/" target="_blank" rel="noopener noreferrer">AI Grows and Helps in Creation of New Compounds</a></div><div class="writing-meta science">AI in Science</div></div></li>
-      <li class="writing-item"><span class="writing-num">07</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/when-llms-stop-assisting-start-doing-science-chris-jaimy-antony-tsy2e/" target="_blank" rel="noopener noreferrer">When LLMs Stop Assisting and Start Doing Science</a></div><div class="writing-meta science">AI in Science</div></div></li>
-      <li class="writing-item"><span class="writing-num">08</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/how-ai-transforming-science-just-assisting-chris-jaimy-antony-fvf7e/" target="_blank" rel="noopener noreferrer">How AI is Transforming Science by Co-Authoring it</a></div><div class="writing-meta science">AI in Science</div></div></li>
-      <li class="writing-item"><span class="writing-num">09</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/hypertree-planning-teaching-llms-think-levels-rather-jaimy-antony-lplze/" target="_blank" rel="noopener noreferrer">HyperTree Planning: Teaching LLMs to Think in Levels</a></div><div class="writing-meta reasoning">LLM Reasoning</div></div></li>
-      <li class="writing-item"><span class="writing-num">10</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/how-can-llms-plan-further-ahead-active-passive-chris-jaimy-antony-kbnme/" target="_blank" rel="noopener noreferrer">How can LLMs Plan Further Ahead?</a></div><div class="writing-meta reasoning">LLM Reasoning</div></div></li>
-      <li class="writing-item"><span class="writing-num">11</span><div><div class="writing-title"><a href="https://www.linkedin.com/pulse/how-llms-use-monte-carlo-tree-search-improve-own-chris-jaimy-antony-gv5ge/" target="_blank" rel="noopener noreferrer">How LLMs Use Monte Carlo Tree Search to Improve Their Own Thinking</a></div><div class="writing-meta reasoning">LLM Reasoning</div></div></li>
-    </ul>
-  </div>
-</div>
-
-<div class="divider-pink"></div>
-
-<!-- ═══ SKILLS ═══ -->
-<div id="skills">
-  <div style="padding:40px 40px 0;"><div class="label">06</div><div class="sec-title"><span class="num">06</span> Tools</div></div>
-  <div class="skills-panel">
-    <div class="skills-col">
-      <div class="skills-col-title"><span class="dot"></span> Programming</div>
-      <div class="skill-item"><span class="skill-name">Python</span><span class="skill-freq high">Daily</span></div>
-      <div class="skill-item"><span class="skill-name">Pandas / NumPy</span><span class="skill-freq med">Often</span></div>
-      <div class="skill-item"><span class="skill-name">Matplotlib / Seaborn</span><span class="skill-freq med">Often</span></div>
-      <div class="skill-item"><span class="skill-name">OpenPyXL</span><span class="skill-freq low">Sometimes</span></div>
-    </div>
-    <div class="skills-col">
-      <div class="skills-col-title"><span class="dot"></span> ML &amp; Research</div>
-      <div class="skill-item"><span class="skill-name">Scikit-learn</span><span class="skill-freq med">Often</span></div>
-      <div class="skill-item"><span class="skill-name">Jupyter / Colab</span><span class="skill-freq high">Daily</span></div>
-      <div class="skill-item"><span class="skill-name">Git</span><span class="skill-freq med">Often</span></div>
-      <div class="skill-item"><span class="skill-name">Model Building</span><span class="skill-freq med">Often</span></div>
-    </div>
-    <div class="skills-col">
-      <div class="skills-col-title"><span class="dot"></span> AI &amp; Hardware</div>
-      <div class="skill-item"><span class="skill-name">LLMs / Prompt Eng.</span><span class="skill-freq med">Often</span></div>
-      <div class="skill-item"><span class="skill-name">Diffusion Models</span><span class="skill-freq low">Sometimes</span></div>
-      <div class="skill-item"><span class="skill-name">ESP32 / MicroPython</span><span class="skill-freq med">Often*</span></div>
-      <div class="skill-item"><span class="skill-name">Streamlit / Plotly</span><span class="skill-freq med">Often</span></div>
-    </div>
-  </div>
-  <span class="hand" style="font-size:0.85rem;display:block;padding:8px 40px 0;">* "often" includes times things broke</span>
-  <div class="interests-section">
-    <div class="interests-title">Research Interests</div>
-    <div class="interests-grid">
-      <div class="interest-item"><div class="interest-num">01</div><div class="interest-name">Ethical AI &amp; Accountability</div></div>
-      <div class="interest-item"><div class="interest-num">02</div><div class="interest-name">Counterfactual Fairness</div></div>
-      <div class="interest-item"><div class="interest-num">03</div><div class="interest-name">Causal Fairness</div></div>
-      <div class="interest-item"><div class="interest-num">04</div><div class="interest-name">AI Safety &amp; Alignment</div></div>
-      <div class="interest-item"><div class="interest-num">05</div><div class="interest-name">Computational Epidemiology</div></div>
-      <div class="interest-item"><div class="interest-num">06</div><div class="interest-name">AI in Education</div></div>
-    </div>
-  </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- ═══ CONTACT ═══ -->
-<div id="contact">
-  <div class="contact-section">
-    <div class="contact-left">
-      <div class="label">07</div>
-      <div class="contact-heading">Reach out <span class="pop">anytime</span></div>
-      <p class="contact-body">Research roles, internships, collaborations, open-source projects, or just a conversation about ethical AI. I check my email — I'm told this is rare for a university student.</p>
-      <ul class="contact-links">
-        <li><a href="mailto:chrisjaimyantony@gmail.com" class="contact-link"><span class="cl-key">Email</span><span class="cl-val">chrisjaimyantony@gmail.com</span></a></li>
-        <li><a href="https://www.linkedin.com/in/chris-jaimy-antony" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="cl-key">LinkedIn</span><span class="cl-val">chris-jaimy-antony</span></a></li>
-        <li><a href="https://github.com/chrisjaimyantony" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="cl-key">GitHub</span><span class="cl-val">chrisjaimyantony</span></a></li>
-        <li><a href="tel:+919971271778" class="contact-link"><span class="cl-key">Phone</span><span class="cl-val">+91 99712 71778</span></a></li>
-      </ul>
-    </div>
-    <div class="contact-right">
-      <div class="cc-label"><span class="cc-dot"></span> status: available</div>
-      <div class="cc-text">Open for <em>internships</em> &amp; <em>research roles</em></div>
-      <p class="cc-sub">New Delhi · Remote OK · Grad Aug 2028</p>
-      <div class="cc-chips">
-        <span class="cc-chip">Leadership</span>
-        <span class="cc-chip">Public Speaking</span>
-        <span class="cc-chip">Technical Writing</span>
-        <span class="cc-chip">Team Management</span>
-        <span class="cc-chip">Community Building</span>
-        <span class="cc-chip">Mentoring</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ FOOTER ═══ -->
-<footer>
-  <div class="footer-left">© 2024–2026 Chris Jaimy Antony</div>
-  <div class="footer-center"><span>built with caffeine, curiosity, and mild electrocution</span></div>
-  <div class="footer-right">New Delhi, India</div>
-</footer>
-
+</head><body><a class="skip" href="#main">Skip to content</a><div class="layout" id="top"><header class="header"><div class="sidebar-inner"><a class="nameplate" href="#top"><span class="monogram">C<span>.</span></span><span class="brand-name">Chris Jaimy Antony<small>Research &amp; selected work</small></span></a><button aria-controls="navlinks" aria-expanded="false" class="mobile-menu" id="menu">Menu <span>+</span></button><nav aria-label="Contents" id="navlinks"><a href="#research">Research</a><a href="#experience">About</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav><div class="side-footer"><button class="cv-button">CV ↗</button><button aria-pressed="false" class="theme" id="theme">Dark appearance</button></div></div></header><main id="main"><section aria-labelledby="intro-title" class="intro-section"><div class="masthead"><span>Independent research portfolio <span class="slash">/</span> 2026</span><span>Delhi NCR, India</span></div>
+<div class="hero-grid"><div class="hero-copy"><p class="hero-kicker"><span class="dot"></span> Chris Jaimy Antony · AI research</p><h1 id="intro-title">Whose values<br/>do machines<br/><em>learn?</em></h1><p class="opening">I investigate how language models learn human preferences, and why those preferences sometimes produce unfair or inconsistent behaviour.</p><p class="hero-bio">Third-year Data Science &amp; AI undergraduate at CHRIST University. Working toward graduate research in ethical and trustworthy AI.</p><div class="intro-links"><a class="primary" href="#research">Explore my research <span>↘</span></a><button class="cv-button outline">View academic CV <span>↗</span></button></div></div>
+<div class="hero-poster" data-slide="0" id="poster"><div class="poster-top"><span>RESEARCH QUESTIONS / CONCEPTS</span><span id="poster-index">01 / 03</span></div><div aria-hidden="true" class="poster-art"><svg fill="none" viewbox="0 0 440 300" xmlns="http://www.w3.org/2000/svg"><g class="poster-graphic graphic-0"><path d="M24 150H416M220 16V284" stroke="currentColor" stroke-dasharray="4 5" stroke-opacity=".35"></path><circle cx="158" cy="150" r="104" stroke="currentColor" stroke-width="2"></circle><circle cx="282" cy="150" r="104" stroke="currentColor" stroke-width="2"></circle><path d="M220 66A104 104 0 0 1 220 234A104 104 0 0 1 220 66Z" fill="#f5a66e"></path><circle cx="158" cy="150" fill="currentColor" r="6"></circle><circle cx="282" cy="150" fill="currentColor" r="6"></circle><path d="M158 150L220 150L282 150" stroke="currentColor" stroke-width="1.5"></path><text fill="currentColor" font-size="12" text-anchor="middle" x="150" y="277">A</text><text fill="currentColor" font-size="12" text-anchor="middle" x="290" y="277">B</text></g><g class="poster-graphic graphic-1"><path d="M35 65L165 150L35 235M165 150L300 150M300 150L405 65M300 150L405 235" stroke="currentColor" stroke-width="2"></path><circle cx="35" cy="65" fill="#f5a66e" r="19"></circle><circle cx="35" cy="235" r="19" stroke="currentColor" stroke-width="2"></circle><circle cx="165" cy="150" fill="currentColor" r="36"></circle><circle cx="300" cy="150" r="36" stroke="currentColor" stroke-width="2"></circle><circle cx="405" cy="65" fill="#f5a66e" r="19"></circle><circle cx="405" cy="235" r="19" stroke="currentColor" stroke-width="2"></circle></g><g class="poster-graphic graphic-2"><path d="M33 246H411M33 42V246" stroke="currentColor" stroke-opacity=".6"></path><path d="M45 65L112 85L180 108L248 151L315 174L395 202" stroke="#f5a66e" stroke-dasharray="5 6" stroke-width="3"></path><g stroke="currentColor" stroke-width="2"><rect height="24" width="24" x="33" y="53"></rect><rect height="24" width="24" x="100" y="73"></rect><rect height="24" width="24" x="168" y="96"></rect><rect height="24" width="24" x="236" y="139"></rect><rect height="24" width="24" x="303" y="162"></rect><rect height="24" width="24" x="383" y="190"></rect></g><text fill="currentColor" font-size="12" x="33" y="269">BASELINE</text><text fill="currentColor" font-size="12" text-anchor="end" x="411" y="269">ALIGNMENT STAGES</text></g></svg></div><div class="poster-bottom"><div><p id="poster-title">Same context. Different identity.</p><a href="#cliff" id="poster-link">CLIFF / Counterfactual fairness ↗</a></div><div class="poster-controls"><button aria-label="Previous research question" id="poster-prev">←</button><button aria-label="Next research question" id="poster-next">→</button></div></div></div></div>
+<div class="hero-foot"><div><span class="dot"></span> Open to 2027 research opportunities</div><div><a href="https://github.com/chrisjaimyantony">GitHub ↗</a><a href="https://www.linkedin.com/in/chris-jaimy-antony">LinkedIn ↗</a><a href="https://orcid.org/0009-0003-2703-469X">ORCID ↗</a></div></div></section><section class="section" id="research"><div class="wrap"><div class="section-head"><span class="section-number">/01</span><div><h2>Research in progress.</h2></div><p>Manuscripts and ongoing investigations. Publication status is indicated for each work.</p></div><div aria-label="Filter research" class="filters" id="research-filters"><button aria-pressed="true" class="chip" data-filter="all">All research</button><button aria-pressed="false" class="chip" data-filter="submitted">Submitted</button><button aria-pressed="false" class="chip" data-filter="ongoing">In development / seeking journal</button><button aria-pressed="false" class="chip" data-filter="fairness">Fairness &amp; alignment</button><button aria-pressed="false" class="chip" data-filter="human">Human-centered AI</button></div><div class="research-grid">
+<article class="research-card featured" data-category="submitted fairness" data-number="01" id="cliff"><div><div class="card-head"><span class="eyebrow">Causal evaluation</span><span class="status">Resubmitted · IEEE TAI</span></div><h3>CLIFF</h3><p class="research-question">Who gets a different answer?</p><p>Causal Ladder Inference Framework for Fairness. A structural causal model-inspired framework that evaluates race and gender counterfactuals in matched professional scenarios, combining MMD² diagnostics with multi-judge scoring.</p><p class="pub"><cite>From Statistical Patterns to Counterfactual Comparisons: Evaluating LLM Fairness with CLIFF</cite><br/>Chris Jaimy Antony · Kuljeet Singh<br/>First author · Resubmitted to <em>IEEE Transactions on Artificial Intelligence</em> · December 2026</p><details><summary>Methods, scale &amp; findings</summary><p>200 professional scenarios; 20,449 saved response pairs; 20,445 pairs with usable scores; 80,869 of 81,796 possible judge ratings (98.87%). Four evaluated models: GPT-4o-mini, Claude 3.5 Sonnet, Llama 3.1 70B Instruct and Qwen2 72B Instruct. Mean bias scores increased in all 20 reported comparisons after adding a task to the prompt. These are study-specific results, not universal claims about model fairness.</p><p><a class="card-link" href="https://github.com/chrisjaimyantony?tab=repositories">Browse GitHub repositories ↗</a></p></details></div><div class="figure"><div class="figure-id"><span>FIG. 01</span><span>CLIFF · 2026</span></div><span class="eyebrow">Observed result / CLIFF</span><h4>Prompt format changes measured bias.</h4><p>Race-cue scenarios meeting the 0.65 cutoff.</p><div aria-label="Chart display mode" class="chart-controls"><button aria-pressed="true" class="chip" data-chart="count">Scenarios</button><button aria-pressed="false" class="chip" data-chart="percent">Percent</button><button aria-pressed="false" class="chip" data-chart="prompts">Prompts</button></div><div aria-label="Statement alone: 130 out of 200 scenarios; statement plus task: 194 out of 200 scenarios" id="chart-graphic" role="img"><div class="bar-row"><div class="bar-label"><span>Statement alone</span><b id="bar1">130 / 200</b></div><div class="track"><div class="bar bar-statement"></div></div></div><div class="bar-row"><div class="bar-label"><span>Statement + task</span><b id="bar2">194 / 200</b></div><div class="track"><div class="bar second bar-task"></div></div></div></div><div class="chart-foot"><strong>20/20</strong><p>Comparisons showed a higher mean bias score with an explicit task.</p></div><p class="notice">Three race-cue prompts per scenario; the display switches units, not the underlying data.</p></div></article>
+<article class="research-card" data-category="ongoing fairness" data-number="02" id="rlhf"><div aria-hidden="true" class="study-art art-rlhf"><span>02</span><svg viewbox="0 0 290 150" xmlns="http://www.w3.org/2000/svg"><path d="M25 35 L100 75 L25 115 M100 75 H190 M190 75 L265 35 M190 75 L265 115" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="25" cy="35" fill="currentColor" r="15"></circle><circle cx="25" cy="115" fill="none" r="15" stroke="currentColor" stroke-width="2"></circle><circle cx="100" cy="75" fill="none" r="24" stroke="currentColor" stroke-width="2"></circle><circle cx="190" cy="75" fill="currentColor" r="24"></circle><circle cx="265" cy="35" fill="none" r="15" stroke="currentColor" stroke-width="2"></circle><circle cx="265" cy="115" fill="currentColor" r="15"></circle></svg><span>Preference → reward → policy</span></div><div class="card-head"><span class="eyebrow">Preference learning</span><span class="status">First author · In development</span></div><h3>Ethical RLHF</h3><p class="research-question">Whose judgment becomes the reward?</p><p>Research internship at Universidad de Sevilla, Department of Computer Languages and Systems. Reconstructing an RLHF pipeline to investigate how annotator disagreement and bias propagate through reward modeling and policy optimization.</p><details><summary>Research design</summary><p>Reviewed 35+ papers. Investigating preference purification, counterfactual consistency, rater reliability, distributional regularization and reward/fairness evaluation. First-author manuscript in development; outcomes are not yet reported.</p></details></article>
+<article class="research-card" data-category="ongoing human" data-number="03" id="iris"><div aria-hidden="true" class="study-art art-iris"><span>03</span><svg viewbox="0 0 290 150" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="145" cy="75" r="57"></circle><circle cx="145" cy="75" r="40"></circle><circle cx="145" cy="75" r="24"></circle><path d="M22 75H268M145 5V145" stroke-dasharray="3 5"></path></g><circle cx="145" cy="75" fill="currentColor" r="9"></circle></svg><span>Signal / uncertainty</span></div><div class="card-head"><span class="eyebrow">Human-centered detection</span><span class="status">Seeking suitable journal</span></div><h3>IRIS</h3><p class="research-question">When should people trust a detector?</p><p>Hybrid deepfake identification and calibrated skepticism, bridging machine detection with human cognitive vulnerability and uncertainty-aware interpretation.</p><p class="pub"><cite>Bridging Cognitive Vulnerability and Machine Detection: A Hybrid IRIS Framework for Deepfake Identification and Calibrated Skepticism</cite><br/>Rishika Jain · Chris Jaimy Antony · Meghavi Rana<br/>Second author · Identifying a suitable journal for submission</p><details><summary>Technical approach</summary><p>Combines noise analysis, frozen CLIP-ConvNeXt-XXL semantic features and an Artifacting Probability Score (APS). Three checkpoints evaluated on a CIFAKE sample (N = 400). The framework connects detector output and appropriate human skepticism.</p></details></article>
+<article class="research-card" data-category="ongoing fairness human" data-number="04" id="philosophy"><div aria-hidden="true" class="study-art art-philosophy"><span>04</span><svg viewbox="0 0 290 150" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 22H120V87H20Z M84 87V105L105 87 M170 60H270V125H170Z M190 125V141L211 125"></path><path d="M120 55H152L170 82" stroke-dasharray="5 5"></path><path d="M35 42H105M35 57H95M185 80H255M185 95H230"></path></g></svg><span>Stated / observed</span></div><div class="card-head"><span class="eyebrow">Philosophy of alignment</span><span class="status">Independent · In development</span></div><h3>Alignment &amp; observable behavior</h3><p class="research-question">What does a model actually stand for?</p><p>Comparative case studies of the gap between documented alignment, a model’s self-reported principles, and its observable behavior across contextual framings and user preferences.</p><details><summary>Research questions</summary><p>Under what circumstances do alignment mechanisms yield misleading or inconsistent responses? How much can we infer about intended alignment from a model’s self-description or outward behavior? This work is developing the experimental protocol rather than claiming access to internal model intentions.</p></details></article>
+<article class="research-card" data-category="ongoing fairness" data-number="05" id="theseus"><div aria-hidden="true" class="study-art art-theseus"><span>05</span><svg viewbox="0 0 290 150" xmlns="http://www.w3.org/2000/svg"><rect fill="currentColor" height="66" stroke="currentColor" stroke-width="2" width="42" x="28" y="30"></rect><rect fill="none" height="66" stroke="currentColor" stroke-width="2" width="42" x="76" y="42"></rect><rect fill="currentColor" height="66" stroke="currentColor" stroke-width="2" width="42" x="124" y="54"></rect><rect fill="none" height="66" stroke="currentColor" stroke-width="2" width="42" x="172" y="66"></rect><rect fill="currentColor" height="66" stroke="currentColor" stroke-width="2" width="42" x="220" y="78"></rect></svg><span>Baseline → successive checkpoints</span></div><div class="card-head"><span class="eyebrow">Sequential alignment</span><span class="status">New · In development</span></div><h3>The Theseus Hypothesis</h3><p class="research-question">If we keep replacing its preferences, is it still the same model?</p><p>Inspired by the Ship of Theseus. Designing a lightweight sequential fine-tuning experiment to measure preference drift, retention and behavioral identity relative to an original model.</p><details><summary>Proposed experimental design</summary><p>Compare a baseline model to successive alignment checkpoints using a consistent evaluation set. Examine how preference changes accumulate, whether earlier behaviors persist, and whether a notion of behavioral identity can be operationalized. Currently in development; no experimental results claimed.</p></details></article>
+</div></div></section><section aria-labelledby="news-title" class="news" id="updates"><h2 id="news-title">Lately.</h2><dl><div><dt>Dec 2026</dt><dd>Accepted a manuscript review assignment for <a href="#service">IEEE Transactions on Artificial Intelligence</a>.</dd></div><div><dt>Dec 2026</dt><dd><a href="#cliff">CLIFF</a> resubmitted to IEEE Transactions on Artificial Intelligence.</dd></div><div><dt>Dec 2026</dt><dd>Joined the Darwin cohort of <a href="#experience">Lens Academy's Context Accelerator</a>.</dd></div><div><dt>Dec 2026</dt><dd>Accepted an invitation to review for <a href="#service">HCRS @ WWW 2027</a>.</dd></div></dl></section><section class="section" id="experience"><div class="wrap"><div class="section-head"><span class="section-number">/02</span><div><h2>The person behind the work.</h2></div><p>Research appointments, leadership, teaching and outreach.</p></div><div class="about-note"><p>I want to pursue doctoral research in ethical AI, with an emphasis on evaluation, causal fairness and alignment. My interests span the technical foundations of preference learning and the human consequences of AI decisions.</p><a href="#service">Academic service ↘</a></div><div class="timeline">
+<article class="entry"><div class="small">DEC 2026 — PRESENT</div><div><p class="role">Selected participant · Darwin cohort</p><h3>Lens Academy — AI Safety Context Accelerator</h3><p>Exploring the AI safety research landscape, alignment perspectives and competing theories of change through the Context Accelerator.</p></div></article>
+<article class="entry"><div class="small">2026 · SPAIN</div><div><p class="role">Research intern · First-author work</p><h3>Universidad de Sevilla</h3><p>Department of Computer Languages and Systems. Three-month research internship on ethical RLHF, preference reliability, counterfactual consistency and bias in model alignment.</p></div></article>
+<article class="entry"><div class="small">SEP 2024 — PRESENT</div><div><p class="role">Overall Head · Centre for Artificial Intelligence</p><h3>CHRIST University, Delhi NCR</h3><p>Lead five verticals: Research &amp; Content, Public Relations, Technical, Event Management and Design. Progressed from Interim Lead (2024–25) to Research &amp; Content Head (2025–26) to Overall Head (August 2026–present).</p><p class="teaching-note">Taught Agentic AI to final-year students campus-wide, coordinated student instructors and tracked teaching sessions. Led interdisciplinary psychology AI training, Daksh outreach, Clash of Minds, Promptography and faculty development initiatives. Co-facilitated an AI Toolkit workshop (17 tools, 54 registered participants) and supported an AR/VR workshop (80+ attendees).</p></div></article>
+<article class="entry"><div class="small">MAY — JUN 2025</div><div><p class="role">Technical Writing &amp; AI Intern</p><h3>Avishkaar</h3><p>Developed technical presentations, tested educational and customer-engagement chatbots, and documented an API integration proposal for customer service automation.</p></div></article>
+<article class="entry"><div class="small">SEP 2024 — APR 2025</div><div><p class="role">Selected campus trainer</p><h3>Intel Unnati AI &amp; ML Program</h3><p>Taught Python and machine learning fundamentals through four hands-on classes.</p></div></article>
+<article class="entry"><div class="small">AUG 2024 — PRESENT</div><div><p class="role">Volunteer · Department Social Action</p><h3>Digital literacy outreach</h3><p>Delivered foundational computing, email and productivity software sessions for campus support staff and underserved schools.</p></div></article>
+<article class="entry"><div class="small">JUL 2024 — PRESENT</div><div><p class="role">Undergraduate · Third year</p><h3>B.Sc. Data Science &amp; Artificial Intelligence</h3><p>CHRIST (Deemed to be University), Delhi NCR. Coursework includes machine learning, statistics, regression, neural networks, graph theory and data analysis.</p></div></article>
+</div></div></section><section class="section" id="service"><div class="wrap"><div class="section-head"><span class="section-number">/03</span><div><h2>Academic service.</h2></div><p>Peer review appointments and scholarly service.</p></div><div class="service-grid"><article class="panel"><span class="status">Review assignment accepted</span><h3>IEEE Transactions on Artificial Intelligence</h3><p>Invited peer reviewer · December 2026. Accepted a manuscript review assignment on 7 December 2026.</p></article><article class="panel"><span class="status">Reviewer invitation accepted</span><h3>HCRS @ WWW 2027</h3><p>Reviewer for the 3rd Workshop on Human-Centered Recommender Systems. Invitation accepted in December 2026.</p></article></div></div></section><section class="section" id="projects"><div class="wrap"><div class="section-head"><span class="section-number">/04</span><div><h2>Things I’ve built.</h2></div><p>Software, applied machine learning and engineering prototypes.</p></div><div class="filters" id="project-filters"><button aria-pressed="true" class="chip" data-filter="all">All projects</button><button aria-pressed="false" class="chip" data-filter="ai">AI &amp; data</button><button aria-pressed="false" class="chip" data-filter="systems">Systems</button></div><div class="project-grid" id="project-grid">
+<article class="project" data-category="ai"><span class="eyebrow">Explainable AI</span><h3>AERIS</h3><p>I built AERIS around NASA C-MAPSS turbofan data. It traces a maintenance recommendation back to the sensor evidence, so a reader can inspect why the system flagged an engine.</p><a class="card-link" href="https://aeris-eight-orpin.vercel.app/">Live demo ↗</a></article>
+<article class="project" data-category="systems"><span class="eyebrow">Edge computing</span><h3>S.E.N.T.R.Y.</h3><p>ESP32/MicroPython respiratory screening prototype integrating respiratory measurements, heart rate, SpO₂ and contactless temperature. Explores sensor calibration in resource-limited settings; not a validated medical device.</p></article>
+<article class="project" data-category="ai"><span class="eyebrow">Energy forecasting</span><h3>E.A.R.T.H.</h3><p>Streamlit dashboard for exploring and forecasting renewable energy trends across Indian states and five energy sources, using cleaned government datasets and source-specific models.</p><a class="card-link" href="https://github.com/chrisjaimyantony/renewable-india-dataset">View repository ↗</a></article>
+<article class="project" data-category="systems"><span class="eyebrow">macOS development</span><h3>HyperMac</h3><p>Swift macOS window manager in alpha development, using Accessibility APIs, automated tiling, persistent window ordering and animated layout transitions.</p><a class="card-link" href="https://github.com/chrisjaimyantony/HyperMac">View repository ↗</a></article>
+<article class="project" data-category="ai"><span class="eyebrow">Generative AI</span><h3>ComicCrafter</h3><p>Turns a story prompt into a sequence of comic panels using an LLM and a locally hosted diffusion model.</p><a class="card-link" href="https://github.com/Delirious-code/ComicCrafter">View repository ↗</a></article>
+<article class="project" data-category="ai"><span class="eyebrow">Productivity</span><h3>AI Task Scheduler</h3><p>Turns conversational input into a structured to-do list.</p><a class="card-link" href="https://github.com/Delirious-code/AI-Task-Scheduler">View repository ↗</a></article>
+<article class="project" data-category="systems"><span class="eyebrow">Augmented reality</span><h3>AR Planet Viewer</h3><p>An augmented reality viewer for exploring planets.</p><a class="card-link" href="https://github.com/Delirious-code/AR_VR_Project">View repository ↗</a></article>
+<article class="project" data-category="ai systems"><span class="eyebrow">Applied AI / Coursework</span><h3>Agentic AI &amp; APIs</h3><p>Notebook-based conversational agents, memory, tool calling, exception handling and FastAPI services with OpenAPI specifications. Explored healthcare assistance and NVIDIA NIM / Groq integrations.</p><a class="card-link" href="https://github.com/chrisjaimyantony?tab=repositories">Browse GitHub ↗</a></article>
+</div></div></section><section class="section" id="writing"><div class="wrap"><div class="section-head"><span class="section-number">/05</span><div><h2>Notes from the field.</h2></div><p>Essays on model behaviour, reasoning and AI in science.</p></div><div id="essays"><a class="essay" href="https://www.linkedin.com/pulse/why-your-llm-biased-its-because-trained-reddit-chris-jaimy-antony-ez4le/"><span class="small">Fairness &amp; Bias</span><strong>Why is Your LLM Biased? No, it's Not Because it was Trained on Reddit</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/your-model-might-racist-even-though-you-tried-chris-jaimy-antony-ap8he/"><span class="small">Fairness &amp; Bias</span><strong>Your Model Might be Racist (Even Though You Tried)</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/just-react-said-itll-fine-lied-chris-jaimy-antony-exnre/"><span class="small">LLM Reasoning</span><strong>"Just ReAct." They Said. (They Lied)</strong><span aria-hidden="true">↗</span></a><details class="archive"><summary>Explore 8 more essays</summary><a class="essay" href="https://www.linkedin.com/pulse/llms-cant-think-unless-can-comedy-two-conclusions-chris-jaimy-antony-lgn0f/"><span class="small">LLM Reasoning</span><strong>LLMs Can't Think, Unless They Can. The Comedy of Two Conclusions</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/ai-steps-labs-spatial-agent-future-biology-chris-jaimy-antony-fdfhe/"><span class="small">AI in Science</span><strong>AI Steps Into Labs: Spatial Agent and the Future of Biology</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/ai-grows-helps-creation-new-compounds-chris-jaimy-antony-f86be/"><span class="small">AI in Science</span><strong>AI Grows and Helps in Creation of New Compounds</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/when-llms-stop-assisting-start-doing-science-chris-jaimy-antony-tsy2e/"><span class="small">AI in Science</span><strong>When LLMs Stop Assisting and Start Doing Science</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/how-ai-transforming-science-just-assisting-chris-jaimy-antony-fvf7e/"><span class="small">AI in Science</span><strong>How AI is Transforming Science by Co-Authoring it</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/hypertree-planning-teaching-llms-think-levels-rather-jaimy-antony-lplze/"><span class="small">LLM Reasoning</span><strong>HyperTree Planning: Teaching LLMs to Think in Levels</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/how-can-llms-plan-further-ahead-active-passive-chris-jaimy-antony-kbnme/"><span class="small">LLM Reasoning</span><strong>How can LLMs Plan Further Ahead?</strong><span aria-hidden="true">↗</span></a>
+<a class="essay" href="https://www.linkedin.com/pulse/how-llms-use-monte-carlo-tree-search-improve-own-chris-jaimy-antony-gv5ge/"><span class="small">LLM Reasoning</span><strong>How LLMs Use Monte Carlo Tree Search to Improve Their Own Thinking</strong><span aria-hidden="true">↗</span></a></details></div></div></section><section class="section" id="skills"><div class="wrap"><div class="section-head"><span class="section-number">/06</span><div><h2>Methods &amp; tools.</h2></div><p>Research methods, programming and technical systems.</p></div><div class="tool-grid"><article class="panel"><h3>Research &amp; evaluation</h3><p>Causal modeling · Counterfactual fairness · RLHF · Reward modeling · Experimental design · Statistical analysis · LLM evaluation · scikit-learn</p></article><article class="panel"><h3>Models &amp; development</h3><p>Python · Llama · DeBERTa · Mistral · LoRA · Ollama · NVIDIA NIM · Groq · FastAPI · Flask · Git · Jupyter · Google Colab</p></article><article class="panel"><h3>Data &amp; systems</h3><p>Pandas · NumPy · R (basic) · Plotly · Matplotlib · Tableau · Streamlit · Swift · macOS Accessibility APIs · MicroPython · ESP32</p></article></div></div></section><section class="section" id="contact"><div class="wrap"><div class="contact"><div><h2>Let’s talk research.</h2><p>My long-term goal is doctoral research in ethical and trustworthy AI. I am interested in research internships, collaborations and graduate opportunities involving model alignment, causal reasoning, fairness and evaluation. Based in Delhi NCR; open to remote and international opportunities.</p></div><div class="contact-links"><a class="primary" href="mailto:chrisjaimyantony@gmail.com">Email me <span>↗</span></a><button class="outline" id="copy-email">Copy email address <span>⧉</span></button><a class="outline" href="https://www.linkedin.com/in/chris-jaimy-antony">LinkedIn <span>↗</span></a><a class="outline" href="https://github.com/chrisjaimyantony">GitHub <span>↗</span></a><button class="outline cv-button">Print / save academic CV <span>↓</span></button><p aria-live="polite" class="copy-message" id="copy-message"></p></div></div></div></section><footer class="footer"><span>© 2026 Chris Jaimy Antony · Updated 7 December 2026</span><a href="#top">Back to top ↑</a></footer></main></div><section aria-hidden="true" class="cv-print"><h1>Chris Jaimy Antony</h1><p>AI Research / Trustworthy ML · Delhi NCR, India</p><p>chrisjaimyantony@gmail.com · github.com/chrisjaimyantony · ORCID 0009-0003-2703-469X</p><h2>Education</h2><p>B.Sc. Data Science &amp; Artificial Intelligence, CHRIST (Deemed to be University), Delhi NCR · July 2024–present</p><h2>Research &amp; manuscripts</h2><article><h3>CLIFF — First author</h3><p>From Statistical Patterns to Counterfactual Comparisons: Evaluating LLM Fairness with CLIFF. Chris Jaimy Antony and Kuljeet Singh. Resubmitted to IEEE Transactions on Artificial Intelligence, December 2026. 200 professional scenarios; 20,445 usable response pairs; 80,869 usable judge ratings.</p></article><article><h3>Universidad de Sevilla — Research intern &amp; first-author manuscript</h3><p>2026. Ethical RLHF, rater reliability, preference purification, counterfactual consistency, distributional regularization; DeBERTa, Llama 3 and LoRA. Reviewed 35+ papers. Manuscript in development.</p></article><article><h3>IRIS — Second author</h3><p>Bridging Cognitive Vulnerability and Machine Detection: A Hybrid IRIS Framework for Deepfake Identification and Calibrated Skepticism. Rishika Jain, Chris Jaimy Antony and Meghavi Rana. Identifying a suitable journal for submission. SRM/ResNet-50, frozen CLIP features and APS; CIFAKE (N=400).</p></article><article><h3>AI philosophy — Independent research</h3><p>Comparative evaluation of documented, self-reported and observable alignment. Manuscript in development.</p></article><article><h3>The Theseus Hypothesis — Ongoing</h3><p>Sequential fine-tuning, preference drift and behavioral identity. Experimental design in development.</p></article><h2>Academic service</h2><p>IEEE Transactions on Artificial Intelligence — accepted manuscript review assignment, December 2026.</p><p>HCRS @ WWW 2027 — accepted reviewer invitation, December 2026.</p><h2>Experience &amp; leadership</h2><p>Lens Academy — Darwin cohort, Context Accelerator (December 2026–present).</p><p>Centre for AI, CHRIST — Overall Head (August 2026–present); Research &amp; Content Head (2025–26); Interim Lead (2024–25). Led five verticals, campus-wide Agentic AI teaching and instructor coordination, psychology training and interdisciplinary events.</p><p>Avishkaar — Technical Writing &amp; AI Intern (May–June 2025); chatbot testing and API integration proposal.</p><p>Intel Unnati — Campus AI/ML trainer (September 2024–April 2025); four Python/ML classes.</p><p>Department Social Action — Digital literacy volunteer (August 2024–present).</p><h2>Technical projects</h2><p>AERIS (explainable maintenance), S.E.N.T.R.Y. (ESP32 respiratory screening prototype), E.A.R.T.H. (renewable energy forecasting), HyperMac (Swift window manager), ComicCrafter (generative storytelling), AI Task Scheduler, AR Planet Viewer, Agentic AI &amp; API development.</p><h2>Skills &amp; languages</h2><p>Python, causal modeling, RLHF, LoRA, statistical analysis, scikit-learn, Pandas, NumPy, Git, FastAPI, Streamlit, Jupyter, Tableau, Swift, ESP32. English and Hindi.</p><p>Updated December 2026 · Manuscript and review statuses are not claims of publication or completed reviews.</p></section>
 <script src="script.js"></script>
-</body>
-</html>s
+</body></html>

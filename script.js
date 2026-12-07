@@ -1,55 +1,11 @@
-// ═══ HAMBURGER ═══
-document.getElementById('hamburger').addEventListener('click', function () {
-  this.classList.toggle('open');
-  document.getElementById('navLinks').classList.toggle('open');
-});
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const theme=$('#theme'); let dark=false;try{dark=localStorage.getItem('academic-theme')==='dark'}catch(e){}function setTheme(){document.documentElement.dataset.theme=dark?'dark':'light';theme.textContent=dark?'Light':'Dark';theme.setAttribute('aria-pressed',String(dark));try{localStorage.setItem('academic-theme',dark?'dark':'light')}catch(e){}}setTheme();theme.addEventListener('click',()=>{dark=!dark;setTheme()});
+const menu=$('#menu'),nav=$('#navlinks');function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.querySelector('span').textContent='+'}menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.querySelector('span').textContent=open?'−':'+'});$$('nav a').forEach(a=>a.addEventListener('click',closeMenu));
+function filters(id,items){const buttons=$$('button',$(id));buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$$(items).forEach(x=>x.hidden=b.dataset.filter!=='all'&&!x.dataset.category.split(' ').includes(b.dataset.filter))}));}filters('#research-filters','.research-card');filters('#project-filters','.project');
+function showTarget(){let id=location.hash.slice(1);const node=document.getElementById(id);if(!node)return;if(node.hidden){$('#research-filters [data-filter=all]').click()}}window.addEventListener('hashchange',showTarget);showTarget();
+const values={count:['130 / 200','194 / 200'],percent:['65%','97%'],prompts:['390 / 600','582 / 600']};$$('[data-chart]').forEach(b=>b.addEventListener('click',()=>{$$('[data-chart]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const [a,c]=values[b.dataset.chart];$('#bar1').textContent=a;$('#bar2').textContent=c;$('#chart-graphic').setAttribute('aria-label',`Statement alone: ${a}; statement plus task: ${c}`)}));
+$$('.cv-button').forEach(b=>b.addEventListener('click',()=>window.print()));$('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('chrisjaimyantony@gmail.com');$('#copy-message').textContent='Email copied.'}catch(e){$('#copy-message').textContent='chrisjaimyantony@gmail.com'}});
+let ticking=false;function active(){let id='top';for(const e of $$('main>.section'))if(e.getBoundingClientRect().top<=130)id=e.id;$$('nav a').forEach(a=>{const on=a.hash==='#'+id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});ticking=false}window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(active);ticking=true}},{passive:true});active();
 
-// ═══ CLOSE MOBILE NAV ON LINK CLICK ═══
-document.getElementById('navLinks').querySelectorAll('a').forEach(function (a) {
-  a.addEventListener('click', function () {
-    document.getElementById('hamburger').classList.remove('open');
-    document.getElementById('navLinks').classList.remove('open');
-  });
-});
-
-// ═══ ACTIVE NAV LINK ON SCROLL ═══
-var navObserver = new IntersectionObserver(
-  function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        document.querySelectorAll('.nav-links a').forEach(function (link) {
-          link.classList.toggle(
-            'active',
-            link.getAttribute('href') === '#' + entry.target.id
-          );
-        });
-      }
-    });
-  },
-  { rootMargin: '-40% 0px -50% 0px' }
-);
-
-['about', 'research', 'projects', 'experience', 'writing', 'skills', 'contact'].forEach(function (id) {
-  var el = document.getElementById(id);
-  if (el) navObserver.observe(el);
-});
-
-// ═══ SCROLL REVEAL ═══
-var revealObserver = new IntersectionObserver(
-  function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('vis');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.06 }
-);
-
-document
-  .querySelectorAll('.exp-card, .proj-card, .writing-item, .skills-col, .interest-item, .contact-left')
-  .forEach(function (el) {
-    el.classList.add('rv');
-    revealObserver.observe(el);
-  });
+const slides=[['Same context. Different identity.','CLIFF / Counterfactual fairness ↗','#cliff'],['Whose judgment becomes the reward?','Ethical RLHF / Preference learning ↗','#rlhf'],['If preferences change, what remains?','Theseus / Behavioral identity ↗','#theseus']];let posterIndex=0;function showPoster(i){posterIndex=(i+slides.length)%slides.length;const [t,l,h]=slides[posterIndex];$('#poster').dataset.slide=posterIndex;$('#poster-index').textContent=`0${posterIndex+1} / 03`;$('#poster-title').textContent=t;$('#poster-link').textContent=l;$('#poster-link').href=h;}$('#poster-prev').onclick=()=>showPoster(posterIndex-1);$('#poster-next').onclick=()=>showPoster(posterIndex+1);$('#poster-bottom')?.setAttribute('aria-live','polite');$('#poster-title').setAttribute('aria-live','polite');
+const progress=document.createElement('div');progress.className='read-progress';progress.setAttribute('aria-hidden','true');document.body.append(progress);function updateProgress(){const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'}addEventListener('scroll',updateProgress,{passive:true});addEventListener('resize',updateProgress);updateProgress();
